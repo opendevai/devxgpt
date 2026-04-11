@@ -1,0 +1,175 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Production build
+dist/
+build/
+out/
+
+# Electron build outputs
+release/
+*.AppImage
+*.snap
+*.deb
+*.rpm
+*.exe
+*.msi
+*.dmg
+*.zip
+
+# Development
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+*.swp
+*.swo
+*~
+.project
+.classpath
+*.c9/
+*.iml
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+.cache
+.parcel-cache
+.eslintcache
+
+# Testing
+coverage/
+.nyc_output/
+
+# Runtime
+*.pid
+*.seed
+*.pid.lock
+
+# Ollama
+ollama_models/
+ollama_data/
+
+# App extraction temp directories
+/tmp/appimage_extracted_*
+
+# Local logs
+*.log
+logs/
+/tmp/devxgpt.log
+
+# Electron crash dumps
+/crash
+
+# Vite cache
+.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# System files
+.gitkeep
+
+# Archive files
+*.rar
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# Virtual environments
+.venv
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+
+# NPM
+.npm
+.eslintcache
+
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# API Keys and Secrets
+.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Sensitive data
+secrets/
+private/
+config/sensitive*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# User-specific files
+.user
+.local
+.config
+
+# CI/CD
+.github/workflows/*.log
+CI_build/
+
+# Misc
+*.orig
+*.rej
+.conflict
+TEMP/
+temp/
+test-results/

@@ -1,0 +1,81 @@
+{
+  "name": "devxgpt",
+  "version": "1.0.0",
+  "description": "DEVxGPT - Local ChatGPT with Ollama",
+  "author": "DEVxGPT",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "electron:dev": "DEVXGPT_DEV_SERVER_URL=http://127.0.0.1:5173 electron .",
+    "start": "npm run build && electron .",
+    "build": "tsc --noEmit && vite build",
+    "package": "npm run build && electron-builder"
+  },
+  "devDependencies": {
+    "@types/react-syntax-highlighter": "^15.5.13",
+    "electron": "^30.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "devxgpt.app",
+    "productName": "DEVxGPT",
+    "files": [
+      "dist/**/*",
+      "main.js",
+      "assets/**/*"
+    ],
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/icon.svg"
+    },
+    "mac": {
+      "icon": "assets/icon.svg",
+      "category": "public.app-category.productivity"
+    },
+    "win": {
+      "icon": "assets/icon.svg",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "DEVxGPT"
+    }
+  },
+  "dependencies": {
+    "@radix-ui/react-dropdown-menu": "^2.1.16",
+    "@radix-ui/react-slot": "^1.2.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "autoprefixer": "^10.4.27",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.8.0",
+    "motion": "^12.38.0",
+    "postcss": "^8.5.9",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-syntax-highlighter": "^16.1.1",
+    "tailwind-merge": "^3.5.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^6.0.2",
+    "vite": "^8.0.8"
+  }
+}

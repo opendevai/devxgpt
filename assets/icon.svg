@@ -1,0 +1,14 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="#2563eb" rx="100"/>
+  <g transform="translate(256, 256)">
+    <!-- Chat bubbles -->
+    <circle cx="-80" cy="-60" r="50" fill="#ffffff" opacity="0.9"/>
+    <path d="M -80 -20 L -80 20 L -40 0 Z" fill="#ffffff" opacity="0.9"/>
+    
+    <circle cx="80" cy="60" r="50" fill="#1e40af" opacity="0.9"/>
+    <path d="M 80 0 L 80 40 L 120 20 Z" fill="#1e40af" opacity="0.9"/>
+    
+    <!-- Code symbols -->
+    <text x="-30" y="0" font-size="40" font-weight="bold" fill="#ffffff" font-family="monospace">&lt;&gt;</text>
+  </g>
+</svg>
